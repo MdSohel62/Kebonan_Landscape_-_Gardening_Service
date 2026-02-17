@@ -1,0 +1,141 @@
+{
+    "version": "0.4",
+    "title": "Error 404",
+    "type": "section",
+    "metadata": {
+        "template_type": "single-404",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "190ce480",
+            "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/kebonan.typelokka.com\/wp-content\/uploads\/2024\/10\/gardener-mowing-backyard-garden-grass-aerial-view-2023-11-27-05-35-15-utc-1-2.jpg",
+                    "id": 32,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "padding": {
+                    "unit": "px",
+                    "top": "150",
+                    "right": "0",
+                    "bottom": "150",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "40",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "71aa66a3",
+                    "settings": {
+                        "content_width": "full",
+                        "title": "404",
+                        "align": "center",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=fc567f7",
+                            "typography_typography": "globals\/typography?id=85e950a"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7883f1f1",
+                    "settings": {
+                        "content_width": "full",
+                        "title": "Oops, Page Not\u00a0Found",
+                        "align": "center",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=4d965c5",
+                            "typography_typography": "globals\/typography?id=aab710c"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3d901213",
+                    "settings": {
+                        "content_width": "full",
+                        "editor": "<p>Volutpat eu massa cras mauris lacus adipiscing ultrices. Imperdiet eu amet imperdiet suscipit quisque ipsum odio. Blandit ac mi magna maecenas arcu semper. Aliquam porttitor augue id diam.<\/p>",
+                        "align": "center",
+                        "_element_width": "initial",
+                        "_element_width_mobile": "inherit",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "_flex_align_self": "center",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=847119b"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "44195ed8",
+                    "settings": {
+                        "content_width": "full",
+                        "text": "Back To Homepage",
+                        "align": "center",
+                        "align_mobile": "justify",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "12",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width_mobile": "inherit",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=e693614",
+                            "button_text_color": "globals\/colors?id=fc567f7",
+                            "hover_color": "globals\/colors?id=0c1292c",
+                            "button_background_hover_color": "globals\/colors?id=secondary"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
